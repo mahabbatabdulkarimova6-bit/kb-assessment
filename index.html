@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оценка знаний сотрудников КБ — Казахтелеком</title>
+  <meta name="description" content="Система оценки знаний сотрудников Корпоративного бизнеса Казахтелеком">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- ── Login Screen ── -->
+<div id="loginScreen" class="login-screen">
+  <div class="login-card">
+    <div class="login-header">
+      <div class="login-icon">📊</div>
+      <h1>Оценка знаний сотрудников</h1>
+      <p>Корпоративный бизнес · Казахтелеком</p>
+    </div>
+    <div class="demo-badge">
+      🔐 Демо-режим — выберите пользователя для входа
+    </div>
+    <div id="userList"></div>
+  </div>
+</div>
+
+<!-- ── App Shell ── -->
+<div id="app" class="app-layout hidden">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">КБ · Знания</div>
+    <div class="sidebar-user" id="sidebarUser"></div>
+    <nav class="sidebar-nav" id="sidebarNav"></nav>
+    <button class="sidebar-logout" onclick="App.logout()">⬅ Выйти</button>
+  </aside>
+
+  <!-- Main content area -->
+  <div class="app-content">
+    <header class="topbar">
+      <h2 id="pageTitle">Главная</h2>
+      <div class="topbar-actions" id="topbarActions"></div>
+    </header>
+    <main class="page-content" id="pageContent"></main>
+  </div>
+</div>
+
+<!-- ── Test Taking Modal ── -->
+<div id="testModal" class="test-modal hidden">
+  <div id="testContent"></div>
+</div>
+
+<script src="js/db.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
